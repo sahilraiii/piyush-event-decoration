@@ -19,6 +19,9 @@ This project can be deployed to Netlify or Vercel. For Netlify, use build comman
 - Add the business's service area and any verified business details you want displayed.
 - Replace customer review placeholders only with genuine customer feedback and permission to publish it.
 - The enquiry form validates the required fields and opens WhatsApp with a pre-filled message to +91 84238 48321. It does not store form submissions in a database.
+- The canonical URL, Open Graph tags, `public/robots.txt` and `public/sitemap.xml` currently point at `https://sahilraiii.github.io/piyush-event-decoration/`. Update all four if a custom domain is added.
+- Location claims (Mauranipur, Jhansi, nearby areas) and all service descriptions are written to match the business as described by the owner. Nothing unverified should be added without evidence.
+- See `docs/local-seo.md` for the positioning, the proposed keyword targets (not measured) and the remaining off-page SEO work.
 
 ## Main files
 

@@ -23,53 +23,86 @@ const photos = {
 };
 
 const services = [
-  [
-    'Wedding Decoration',
-    'A grand celebration styled around your story, royal traditions and the breathtaking atmosphere you imagine.',
-    '✧',
-    photos.mandap
-  ],
-  [
-    'Wedding Stage & Mandap',
-    'A sacred centrepiece crafted with intricate floral carving, royal drapery and ambient illumination.',
-    '❋',
-    photos.stage
-  ],
-  [
-    'Engagement & Reception',
-    'Opulent floral arches, sparkling light canopies and exquisite banquet styling for every celebration.',
-    '♡',
-    photos.reception
-  ],
-  [
-    'Haldi & Mehndi',
-    'Vibrant yellow marigolds, festive floral swings and picture-perfect corners for pre-wedding rituals.',
-    '✿',
-    photos.haldi
-  ],
-  [
-    'Birthday Decoration',
-    'Personalised modern balloon installations, glowing neon signage and playful themed setups.',
-    '✦',
-    photos.birthday
-  ],
-  [
-    'Anniversary & Custom Events',
-    'Intimate candlelit dinners or grand milestones, brought to life with thoughtful, bespoke details.',
-    '❀',
-    photos.anniversary
-  ]
+  {
+    name: 'Wedding Decoration',
+    desc: 'The whole wedding dressed as one look — entrance, mandap, stage, guest seating and lighting planned together for your venue.',
+    icon: '✧',
+    img: photos.mandap,
+    alt: 'Wedding venue decorated with draped fabric, flowers and warm lighting'
+  },
+  {
+    name: 'Mandap & Wedding Stage',
+    desc: 'Mandap and stage decoration with floral panels, drapes, pillars and lighting, sized to your venue and seating.',
+    icon: '❋',
+    img: photos.stage,
+    alt: 'Wedding mandap and stage with floral pillars and ambient lighting'
+  },
+  {
+    name: 'Engagement & Reception',
+    desc: 'Engagement and reception stage decor, floral arches, selfie corners and banquet table styling.',
+    icon: '♡',
+    img: photos.reception,
+    alt: 'Reception hall with a decorated stage, floral arch and styled tables'
+  },
+  {
+    name: 'Haldi & Mehndi',
+    desc: 'Marigold backdrops, floral swings, low seating and photo corners for haldi and mehndi — at home or at a venue.',
+    icon: '✿',
+    img: photos.haldi,
+    alt: 'Marigold-decorated swing and seating set up for a haldi function'
+  },
+  {
+    name: 'Birthday Decoration',
+    desc: 'Balloon setups, themed backdrops, name signage and cake-table styling for children’s and adult birthdays.',
+    icon: '✦',
+    img: photos.birthday,
+    alt: 'Birthday corner with a balloon arch, backdrop and decorated cake table'
+  },
+  {
+    name: 'Anniversary & Family Functions',
+    desc: 'Anniversary and family function decoration — a candlelit corner at home or a larger hall setup with lights and flowers.',
+    icon: '❀',
+    img: photos.anniversary,
+    alt: 'Anniversary setup with candles, flowers and soft evening lighting'
+  }
 ];
 
 const gallery = [
-  { title: 'Royal Mandap Setting', type: 'Mandap', img: photos.mandap, size: 'tall' },
-  { title: 'Haldi & Mehndi Swings', type: 'Haldi', img: photos.haldi },
-  { title: 'Grand Reception Hall', type: 'Reception', img: photos.reception, size: 'wide' },
-  { title: 'Luxury Floral Stage', type: 'Wedding', img: photos.stage },
-  { title: 'Anniversary Courtyard', type: 'Anniversary', img: photos.anniversary },
-  { title: 'Sacred Pheras Setup', type: 'Mandap', img: photos.mandap, size: 'tall' },
-  { title: 'Milestone Birthday Party', type: 'Birthday', img: photos.birthday },
-  { title: 'Crystal & Floral Detail', type: 'Floral', img: photos.stage }
+  { title: 'Floral Mandap Backdrop', type: 'Mandap', img: photos.mandap, size: 'tall', alt: 'Mandap backdrop with floral panels and draped fabric' },
+  { title: 'Marigold Haldi Swing', type: 'Haldi', img: photos.haldi, alt: 'Marigold-decorated swing for a haldi function' },
+  { title: 'Reception Stage & Seating', type: 'Reception', img: photos.reception, size: 'wide', alt: 'Reception stage with floral arch and decorated guest seating' },
+  { title: 'Floral Entrance Stage', type: 'Wedding', img: photos.stage, alt: 'Wedding stage decorated with flowers and warm lighting' },
+  { title: 'Anniversary Candlelit Corner', type: 'Anniversary', img: photos.anniversary, alt: 'Anniversary corner with candles, flowers and fairy lights' },
+  { title: 'Pillar & Drape Mandap', type: 'Mandap', img: photos.mandap, size: 'tall', alt: 'Mandap with floral pillars, drapes and a patterned floor' },
+  { title: 'Balloon Birthday Corner', type: 'Birthday', img: photos.birthday, alt: 'Birthday corner with balloon arch, backdrop and cake table' },
+  { title: 'Floral & Crystal Detail', type: 'Floral', img: photos.stage, alt: 'Close view of floral and crystal decoration detail' }
+];
+
+const faqs = [
+  {
+    q: 'Do you decorate venues in Jhansi as well as Mauranipur?',
+    a: 'Yes. We are based in Mauranipur, in Jhansi district, and decorate functions in both Mauranipur and Jhansi city — banquet halls, farmhouses, hotels, community halls and homes. For towns elsewhere in the district, send us the venue location and we will confirm whether we can cover it.'
+  },
+  {
+    q: 'Can you work with a small budget?',
+    a: 'Yes. A single-function home setup — a backdrop, flowers and lights for a haldi or birthday — costs far less than a full wedding. Tell us your budget range first and we will suggest a design that fits it, rather than a package that does not.'
+  },
+  {
+    q: 'What does wedding decoration usually include?',
+    a: 'A full wedding setup usually covers the entrance, mandap or stage, guest seating, photo corners and lighting. Haldi, mehndi and reception decoration can be added as separate functions. Tell us which functions you are holding and we will quote for exactly those.'
+  },
+  {
+    q: 'Do you handle catering, music or photography?',
+    a: 'No. We are a decoration service, not a full event management agency. Your caterer, DJ and photographer stay separate, which keeps the decoration quote clear about what is and is not included.'
+  },
+  {
+    q: 'How far in advance should we book?',
+    a: 'As early as you can, especially for wedding-season dates, which fill up first. For a single function with a simple design a few days is often enough — message us your date and we will tell you honestly whether it is workable.'
+  },
+  {
+    q: 'Do you visit the venue before quoting?',
+    a: 'For weddings and larger functions, yes where possible, or we work from clear photos and video of the space. Ceiling height, entry width and power supply all change what can be built, so the venue matters to the quote.'
+  }
 ];
 
 function Arrow({ diagonal = false }) {
@@ -170,9 +203,9 @@ export default function App() {
       <div className="scroll-progress-bar" style={{ width: `${scrollProgress}%` }} aria-hidden="true" />
 
       <div className="announcement">
-        <span className="announcement-pill">MADE FOR YOUR MOMENTS</span>
+        <span className="announcement-pill">MAURANIPUR · JHANSI</span>
         <i></i>
-        <span>Thoughtful styling. Beautiful celebrations.</span>
+        <span>Wedding &amp; event decoration, for every budget.</span>
         <i></i>
         <a href="tel:+918423848321" className="announcement-link">ENQUIRE: +91 84238 48321</a>
       </div>
@@ -212,27 +245,27 @@ export default function App() {
         >
           <div className="hero-content hero-entrance">
             <div className="eyebrow light">
-              <span /> CREATING BEAUTIFUL MOMENTS <span />
+              <span /> MAURANIPUR · JHANSI · UTTAR PRADESH <span />
             </div>
             <h1>
-              Creating magical<br />
-              <em>celebrations,</em><br />
-              making memories forever.
+              Wedding &amp; event decoration<br />
+              in <em>Mauranipur &amp; Jhansi.</em>
             </h1>
             <p>
-              From royal weddings to charming family milestones, we turn your special moments into extraordinary experiences.
+              Mandap, stage, reception, haldi, mehndi, birthday and anniversary decoration —
+              designed for your venue, built by our own team and priced for your budget.
             </p>
             <div className="hero-actions">
               <a className="btn btn-gold" href="#gallery">
-                Explore our work <Arrow diagonal />
+                See our setups <Arrow diagonal />
               </a>
-              <WhatsAppLink className="btn btn-outline" message="Hello! I'd like to discuss decoration for my upcoming event.">
-                Enquire on WhatsApp <Arrow diagonal />
+              <WhatsAppLink className="btn btn-outline" message="Hello! I'd like a decoration quote for my function in Mauranipur or Jhansi.">
+                Get a quote on WhatsApp <Arrow diagonal />
               </WhatsAppLink>
             </div>
             <div className="hero-foot">
-              <span>WEDDINGS · CELEBRATIONS · ROYAL DETAILS</span>
-              <span>01 — 06</span>
+              <span>MANDAP · STAGE · HALDI · RECEPTION · BIRTHDAY</span>
+              <span>MAURANIPUR · JHANSI</span>
             </div>
           </div>
           <div className="hero-stamp hero-entrance">
@@ -244,7 +277,7 @@ export default function App() {
 
         <section className="intro section-pad" id="about">
           <div className="intro-image reveal reveal-left">
-            <img src={photos.mandap} alt="Royal Indian wedding mandap decoration" />
+            <img src={photos.mandap} alt="Wedding mandap decorated with flowers, drapes and lighting" />
             <div className="image-note">
               <span>THE LITTLE DETAILS</span>
               <b>Make the<br />biggest memories.</b>
@@ -252,24 +285,27 @@ export default function App() {
           </div>
           <div className="intro-copy reveal reveal-right">
             <div className="eyebrow">
-              <span /> A LITTLE ABOUT US
+              <span /> WHO WE ARE
             </div>
             <h2>
-              Every celebration<br />
-              deserves to feel <em>extraordinary.</em>
+              A decoration team<br />
+              from <em>Mauranipur.</em>
             </h2>
             <p className="lead">
-              At Piyush Event & Decoration, we believe the setting is part of the story.
+              Piyush Event & Decoration is a wedding and event decoration service based in Mauranipur, Uttar Pradesh, working across Jhansi.
             </p>
             <p>
-              We bring ideas, vibrant colors, fragrant florals and thoughtful details together to create celebrations that feel distinctly personal. From an intimate Haldi ceremony to a grand royal wedding, our focus is on understanding your vision and bringing it to life beautifully.
+              We do one job: making the place where your celebration happens feel right. Mandaps, stages, entrances, seating and photo corners are planned around your rituals, your colours and the budget you actually have — from a haldi corner at home to a full wedding at a Jhansi banquet hall.
+            </p>
+            <p>
+              We are decorators, not an event management agency. That focus is why quotes stay clear and the setup gets our full attention.
             </p>
             <a className="text-link" href="#services">
-              Discover what we do <Arrow diagonal />
+              See what we decorate <Arrow diagonal />
             </a>
             <div className="intro-sign">
               <span>PIYUSH EVENT & DECORATION</span>
-              <b>Creating beautiful moments.</b>
+              <b>Wedding &amp; event decoration · Mauranipur &amp; Jhansi</b>
             </div>
           </div>
         </section>
@@ -278,31 +314,31 @@ export default function App() {
           <div className="section-heading reveal">
             <div>
               <div className="eyebrow">
-                <span /> WHAT WE CREATE
+                <span /> WHAT WE DECORATE
               </div>
               <h2>
-                Made for moments<br />
-                <em>that matter.</em>
+                Decoration for<br />
+                <em>every function.</em>
               </h2>
             </div>
             <p>
-              One special day, a hundred little details. Explore our bespoke decoration services, thoughtfully shaped around your occasion.
+              The setups we build most often in Mauranipur and Jhansi. Each one is designed around your venue rather than copied from a catalogue, and each can be scaled to the budget you have.
             </p>
           </div>
           <div className="service-grid stagger-grid">
-            {services.map(([name, desc, icon, img], i) => (
-              <article className="service-card reveal" key={name}>
+            {services.map((service, i) => (
+              <article className="service-card reveal" key={service.name}>
                 <div className="service-photo">
-                  <img src={img} alt={`${name} decoration by Piyush Event & Decoration`} loading="lazy" />
+                  <img src={service.img} alt={service.alt} loading="lazy" />
                   <span className="service-number">0{i + 1}</span>
-                  <span className="service-icon">{icon}</span>
+                  <span className="service-icon">{service.icon}</span>
                 </div>
                 <div className="service-info">
-                  <h3>{name}</h3>
-                  <p>{desc}</p>
+                  <h3>{service.name}</h3>
+                  <p>{service.desc}</p>
                   <WhatsAppLink
                     className="mini-link"
-                    message={`Hello! I'd like to enquire about ${name.toLowerCase()}.`}
+                    message={`Hello! I'd like a quote for ${service.name.toLowerCase()} in Mauranipur or Jhansi.`}
                   >
                     Enquire <Arrow diagonal />
                   </WhatsAppLink>
@@ -315,8 +351,8 @@ export default function App() {
         <section className="quote-band reveal">
           <div className="quote-ornament">✳</div>
           <p>
-            “The best celebrations don't just look beautiful.<br />
-            <em>They feel like you.”</em>
+            “Every celebration has a budget.<br />
+            <em>None of them should look like one.”</em>
           </p>
           <span>PIYUSH EVENT & DECORATION</span>
         </section>
@@ -325,15 +361,15 @@ export default function App() {
           <div className="section-heading gallery-heading reveal">
             <div>
               <div className="eyebrow">
-                <span /> A GLIMPSE OF THE MAGIC
+                <span /> STYLE IDEAS
               </div>
               <h2>
-                Scenes worth<br />
-                <em>remembering.</em>
+                Setups we can<br />
+                <em>build for you.</em>
               </h2>
             </div>
             <p>
-              Visual highlights of our curated event styling, mandap arrangements, and celebration themes.
+              The styles we work in — mandap, stage, haldi, reception and celebration setups. Send us a photo you like and we will tell you how close we can get within your budget.
             </p>
           </div>
           <div className="filters reveal" role="group" aria-label="Filter gallery">
@@ -355,7 +391,7 @@ export default function App() {
                 onClick={() => setActivePhoto(item)}
                 aria-label={`View ${item.title}`}
               >
-                <img src={item.img} alt={item.title} loading="lazy" />
+                <img src={item.img} alt={item.alt} loading="lazy" />
                 <span className="gallery-overlay">
                   <small>{item.type}</small>
                   <b>{item.title}</b>
@@ -365,7 +401,7 @@ export default function App() {
             ))}
           </div>
           <div className="gallery-bottom reveal">
-            <span>IMAGINE IT. WE'LL HELP CREATE IT.</span>
+            <span>SEEN SOMETHING YOU LIKE? SEND US THE PHOTO.</span>
             <WhatsAppLink
               className="text-link"
               message="Hello! I'd like to discuss a custom event decoration setup."
@@ -377,47 +413,47 @@ export default function App() {
 
         <section className="why section-pad">
           <div className="why-image reveal reveal-left">
-            <img src={photos.stage} alt="Elegant Indian wedding floral decor" loading="lazy" />
+            <img src={photos.stage} alt="Wedding stage with floral arrangements and warm lighting" loading="lazy" />
             <div className="why-image-caption">A THOUGHTFUL TOUCH, IN EVERY CORNER.</div>
           </div>
           <div className="why-copy reveal reveal-right">
             <div className="eyebrow light">
-              <span /> THE PIYUSH PROMISE
+              <span /> HOW WE WORK
             </div>
             <h2>
-              Beautiful by design.<br />
-              <em>Personal by nature.</em>
+              Decoration only.<br />
+              <em>Done properly.</em>
             </h2>
             <p>
-              We want every detail to feel considered, every setup to feel welcoming, and every celebration to feel unmistakably yours.
+              We would rather decorate well than do everything. Here is what that means when you book us.
             </p>
             <div className="promise-list">
               <div>
                 <b>01</b>
                 <span>
-                  <strong>Creative Concepts</strong>
-                  <small>Fresh themes shaped around your personality and rituals.</small>
+                  <strong>Your budget comes first</strong>
+                  <small>Tell us the range you can spend and we design to it, not around it.</small>
                 </span>
               </div>
               <div>
                 <b>02</b>
                 <span>
-                  <strong>Personalised Styling</strong>
-                  <small>Floral selections and lighting details reflecting your taste.</small>
+                  <strong>Planned for the actual venue</strong>
+                  <small>Ceiling height, entry width and power supply change the plan.</small>
                 </span>
               </div>
               <div>
                 <b>03</b>
                 <span>
-                  <strong>Punctual & Careful Execution</strong>
-                  <small>Hassle-free setup managed from blueprint to execution.</small>
+                  <strong>Set up and cleared by our team</strong>
+                  <small>We install before the function and remove everything afterwards.</small>
                 </span>
               </div>
               <div>
                 <b>04</b>
                 <span>
-                  <strong>Options for Every Occasion</strong>
-                  <small>Flexible packages and custom designs for all event scales.</small>
+                  <strong>One person to talk to</strong>
+                  <small>You deal with the owner directly, from the quote to the final setup.</small>
                 </span>
               </div>
             </div>
@@ -427,125 +463,192 @@ export default function App() {
         <section className="packages section-pad" id="packages">
           <div className="center-heading reveal">
             <div className="eyebrow">
-              <span /> YOUR CELEBRATION, YOUR WAY <span />
+              <span /> BUDGETS &amp; PACKAGES <span />
             </div>
             <h2>
-              Find your kind<br />
-              of <em>beautiful.</em>
+              Decoration that fits<br />
+              <em>your budget.</em>
             </h2>
             <p>
-              Every event is different. Tell us what you have in mind and we'll help shape a decoration plan that feels right for you.
+              We decorate single home functions and full weddings. These three starting points cover most enquiries — every quote is built around your venue, dates and list of functions.
             </p>
           </div>
           <div className="package-grid stagger-grid">
             <article className="package-card reveal">
-              <span className="package-kicker">01 / THE ESSENTIALS</span>
+              <span className="package-kicker">01 / SINGLE FUNCTION</span>
               <h3>
                 Basic<br />
                 <em>Celebration</em>
               </h3>
-              <p>Thoughtful decoration for intimate gatherings and special family moments.</p>
+              <p>One function, decorated properly — a haldi, birthday, engagement or small family celebration.</p>
               <ul>
-                <li>Event-specific decoration concept</li>
-                <li>Key photo-zone & backdrop styling</li>
-                <li>Ambient lighting and floral touches</li>
+                <li>Backdrop or photo-corner styling</li>
+                <li>Floral and fabric work in your colours</li>
+                <li>Basic lighting and seating decor</li>
               </ul>
               <WhatsAppLink
                 className="package-link"
-                message="Hello! I'd like a custom quote for the Basic Celebration package."
+                message="Hello! I'd like a quote for a single-function decoration in Mauranipur or Jhansi."
               >
-                <span>Get a custom quote</span> <Arrow diagonal />
+                <span>Ask for a quote</span> <Arrow diagonal />
               </WhatsAppLink>
             </article>
 
             <article className="package-card featured reveal">
-              <span className="package-ribbon">MOST POPULAR</span>
-              <span className="package-kicker">02 / THE SIGNATURE</span>
+              <span className="package-ribbon">FULL WEDDING</span>
+              <span className="package-kicker">02 / WEDDING</span>
               <h3>
-                Premium<br />
-                <em>Wedding</em>
+                Wedding<br />
+                <em>Decoration</em>
               </h3>
-              <p>A cohesive wedding look with considered details across your entire celebration.</p>
+              <p>Several functions dressed as one consistent look, from haldi through to the reception.</p>
               <ul>
-                <li>Personalised wedding theme styling</li>
-                <li>Grand stage or mandap floral decoration</li>
-                <li>Entrance walkway & welcome signage</li>
-                <li>Coordinated guest table decor</li>
+                <li>Mandap or wedding stage decoration</li>
+                <li>Entrance, walkway and welcome signage</li>
+                <li>Haldi, mehndi or reception add-ons</li>
+                <li>Guest seating and photo-corner styling</li>
               </ul>
               <WhatsAppLink
                 className="package-link"
-                message="Hello! I'd like a custom quote for the Premium Wedding package."
+                message="Hello! I'd like a quote for full wedding decoration in Mauranipur or Jhansi."
               >
-                <span>Get a custom quote</span> <Arrow diagonal />
+                <span>Ask for a quote</span> <Arrow diagonal />
               </WhatsAppLink>
             </article>
 
             <article className="package-card reveal">
-              <span className="package-kicker">03 / THE GRAND AFFAIR</span>
+              <span className="package-kicker">03 / LARGE VENUES</span>
               <h3>
                 Royal Wedding<br />
                 <em>Experience</em>
               </h3>
-              <p>A royal celebration concept, tailored to your grandest scale and dreams.</p>
+              <p>For grand venues and multi-day weddings where the decoration is the centrepiece.</p>
               <ul>
-                <li>Custom event design direction & 3D planning</li>
-                <li>Statement royal mandap & luxury chandelier stage</li>
-                <li>Complete venue fairy lighting and floral canopies</li>
-                <li>Dedicated on-site styling management</li>
+                <li>Custom design plan for each function</li>
+                <li>Statement mandap or chandelier stage</li>
+                <li>Venue-wide lighting and floral canopies</li>
+                <li>On-site coordination through the function</li>
               </ul>
               <WhatsAppLink
                 className="package-link"
-                message="Hello! I'd like a custom quote for the Royal Wedding Experience."
+                message="Hello! I'd like a quote for grand wedding decoration in Mauranipur or Jhansi."
               >
-                <span>Get a custom quote</span> <Arrow diagonal />
+                <span>Ask for a quote</span> <Arrow diagonal />
               </WhatsAppLink>
             </article>
           </div>
           <p className="package-note reveal">
-            Custom quotes provided after understanding your venue, preferences, guest count, and location.
+            Quotes are based on your venue, dates, number of functions and design — there is no fixed price list.
+            Share your budget and we will tell you honestly what is possible.
           </p>
         </section>
 
-        <section className="testimonials section-pad">
-          <div className="testimonial-mark reveal">“</div>
-          <div className="eyebrow reveal">
-            <span /> CLIENT APPRECIATION
-          </div>
-          <h2 className="reveal">
-            Celebrations filled<br />
-            with <em>joy & memories.</em>
-          </h2>
-          <div className="testimonial-cards stagger-grid">
-            <div className="testimonial-bubble reveal">
-              <p>“The mandap decoration for our wedding was beyond breathtaking. Every single guest complimented the fresh marigolds and royal lighting!”</p>
-              <strong>— Priya & Rahul Sharma</strong>
-              <small>Wedding Mandap & Stage Decor</small>
+        <section className="areas section-pad" id="areas">
+          <div className="section-heading reveal">
+            <div>
+              <div className="eyebrow">
+                <span /> WHERE WE WORK
+              </div>
+              <h2>
+                Decorating in<br />
+                <em>Mauranipur &amp; Jhansi.</em>
+              </h2>
             </div>
-            <div className="testimonial-bubble reveal">
-              <p>“Piyush Event & Decoration created the most vibrant Haldi setup for our family. The floral swing was the highlight of the event photos!”</p>
-              <strong>— Amit Verma</strong>
-              <small>Haldi & Pre-Wedding Celebration</small>
-            </div>
+            <p>
+              We are based in Mauranipur, in Jhansi district, and decorate functions across both.
+              The venue decides what can be built, so tell us where the function is and we will
+              confirm coverage before quoting.
+            </p>
           </div>
+          <div className="area-grid stagger-grid">
+            <article className="area-card reveal">
+              <span className="area-kicker">MAURANIPUR</span>
+              <h3>Mauranipur &amp; nearby villages</h3>
+              <p>
+                Home functions, community halls, temple premises and local banquet venues — the
+                area we know best, and the one we can reach quickly for setup and last-minute changes.
+              </p>
+              <ul>
+                <li>Wedding, mandap and stage decoration</li>
+                <li>Haldi, mehndi and birthday setups at home</li>
+                <li>Single-function decoration on a small budget</li>
+              </ul>
+              <WhatsAppLink
+                className="mini-link"
+                message="Hello! I'm planning a function in Mauranipur and would like a decoration quote."
+              >
+                Get a Mauranipur quote <Arrow diagonal />
+              </WhatsAppLink>
+            </article>
+            <article className="area-card reveal">
+              <span className="area-kicker">JHANSI</span>
+              <h3>Jhansi city</h3>
+              <p>
+                Banquet halls, farmhouses, hotels and residential venues across Jhansi — including
+                multi-function weddings where every function is decorated to match the others.
+              </p>
+              <ul>
+                <li>Full wedding and reception decoration</li>
+                <li>Engagement and reception stage setups</li>
+                <li>Venue-wide lighting and floral work</li>
+              </ul>
+              <WhatsAppLink
+                className="mini-link"
+                message="Hello! I'm planning a function in Jhansi and would like a decoration quote."
+              >
+                Get a Jhansi quote <Arrow diagonal />
+              </WhatsAppLink>
+            </article>
+          </div>
+          <p className="areas-note reveal">
+            Outside Mauranipur and Jhansi? Send the venue location — if it is within reachable
+            distance we will say so, and if it is not, we will tell you straight.
+          </p>
+        </section>
+
+        <section className="faq section-pad" id="faq">
+          <div className="center-heading reveal">
+            <div className="eyebrow">
+              <span /> BEFORE YOU ENQUIRE <span />
+            </div>
+            <h2>
+              Questions we get<br />
+              <em>most often.</em>
+            </h2>
+          </div>
+          <div className="faq-list">
+            {faqs.map(item => (
+              <details className="faq-item reveal" key={item.q}>
+                <summary>{item.q}</summary>
+                <p>{item.a}</p>
+              </details>
+            ))}
+          </div>
+          <p className="faq-note reveal">
+            Still unsure? <a className="text-link" href="#contact">Send your event details</a> and you
+            will get an answer from the owner, not a call centre.
+          </p>
         </section>
 
         <section className="contact section-pad" id="contact">
           <div className="contact-left reveal reveal-left">
             <div className="eyebrow light">
-              <span /> LET'S MAKE IT MEMORABLE
+              <span /> LET'S PLAN YOUR DECORATION
             </div>
             <h2>
               Have a date<br />
               in <em>mind?</em>
             </h2>
             <p>
-              Tell us a little about your celebration. We'll connect with you directly to understand your vision and provide a transparent, personalized quote.
+              Share the function, the date and the venue in Mauranipur or Jhansi. You will get a clear
+              quote that lists what is included — before you commit to anything.
             </p>
             <div className="contact-details">
               <span>CALL OR WHATSAPP DIRECTLY</span>
               <a href="tel:+918423848321">
                 +91 84238 48321 <Arrow diagonal />
               </a>
+              <span>BASED IN MAURANIPUR · DECORATING IN JHANSI &amp; NEARBY AREAS</span>
               <span>FAST RESPONSE · DIRECT OWNER COMMUNICATION</span>
             </div>
             <WhatsAppLink
@@ -580,12 +683,14 @@ export default function App() {
                   <option value="">Select event type</option>
                   {[
                     'Wedding Decoration',
-                    'Wedding Stage & Mandap',
-                    'Engagement & Reception',
-                    'Haldi & Mehndi',
-                    'Birthday Celebration',
-                    'Anniversary & Private Gathering',
-                    'Other Celebration'
+                    'Mandap & Wedding Stage',
+                    'Engagement',
+                    'Reception',
+                    'Haldi',
+                    'Mehndi',
+                    'Birthday Decoration',
+                    'Anniversary',
+                    'Other Family Function'
                   ].map(v => (
                     <option key={v} value={v}>
                       {v}
@@ -604,7 +709,7 @@ export default function App() {
                 name="location"
                 value={form.location}
                 onChange={update}
-                placeholder="City or venue name"
+                placeholder="Venue or city — e.g. Mauranipur, Jhansi"
                 required
               />
             </label>
@@ -643,16 +748,25 @@ export default function App() {
             </span>
           </a>
           <p>
-            Creating beautiful moments<br />
-            for your most meaningful celebrations.
+            Wedding &amp; event decoration<br />
+            across Mauranipur &amp; Jhansi.
           </p>
           <a href="#home" className="back-top">
             BACK TO TOP ↑
           </a>
         </div>
+        <nav className="footer-nav" aria-label="Footer navigation">
+          <a href="#services">Wedding &amp; mandap decoration</a>
+          <a href="#gallery">Style ideas</a>
+          <a href="#packages">Budgets &amp; packages</a>
+          <a href="#areas">Mauranipur &amp; Jhansi</a>
+          <a href="#faq">FAQs</a>
+          <a href="#contact">Enquire</a>
+        </nav>
         <div className="footer-bottom">
           <span>© {new Date().getFullYear()} PIYUSH EVENT & DECORATION</span>
-          <span>WEDDINGS · RECEPTIONS · MANDAPS · CELEBRATIONS</span>
+          <span>MAURANIPUR, JHANSI DISTRICT · UTTAR PRADESH</span>
+          <a href="tel:+918423848321">+91 84238 48321 ↗</a>
           <a href={WA} target="_blank" rel="noreferrer">
             WHATSAPP ↗
           </a>
@@ -683,7 +797,7 @@ export default function App() {
           <button className="lightbox-close" onClick={() => setActivePhoto(null)} aria-label="Close image">
             ×
           </button>
-          <img src={activePhoto.img} alt={activePhoto.title} onClick={e => e.stopPropagation()} />
+          <img src={activePhoto.img} alt={activePhoto.alt} onClick={e => e.stopPropagation()} />
           <div className="lightbox-caption">
             <span>{activePhoto.type}</span>
             <b>{activePhoto.title}</b>

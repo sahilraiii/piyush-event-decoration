@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sahilraiii.github.io/piyush-event-decoration/sitemap.xml

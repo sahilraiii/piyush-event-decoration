@@ -1222,6 +1222,152 @@ textarea {
   margin-top: 4px;
 }
 
+/* Service Areas */
+.areas {
+  background: var(--paper);
+}
+
+.area-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px;
+}
+
+.area-card {
+  background: var(--card-bg);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 34px 30px;
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition-smooth);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.area-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--gold);
+  box-shadow: var(--shadow-md);
+}
+
+.area-kicker {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  color: #a88730;
+  margin-bottom: 12px;
+}
+
+.area-card h3 {
+  font-family: var(--serif);
+  font-size: 24px;
+  font-weight: 600;
+  color: var(--ink);
+  margin: 0 0 12px;
+}
+
+.area-card p {
+  font-size: 14.5px;
+  line-height: 1.75;
+  color: #5f574f;
+  margin: 0 0 18px;
+}
+
+.area-card ul {
+  list-style: none;
+  margin: 0 0 22px;
+  padding: 0;
+  display: grid;
+  gap: 9px;
+}
+
+.area-card li {
+  position: relative;
+  padding-left: 20px;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #6a625b;
+}
+
+.area-card li::before {
+  content: '✧';
+  position: absolute;
+  left: 0;
+  color: var(--gold);
+}
+
+.areas-note {
+  max-width: 720px;
+  margin: 32px 0 0;
+  font-size: 14px;
+  line-height: 1.8;
+  color: #635b54;
+}
+
+/* FAQ */
+.faq-list {
+  max-width: 900px;
+  margin: 0 auto;
+  border-top: 1px solid var(--line);
+}
+
+.faq-item {
+  border-bottom: 1px solid var(--line);
+}
+
+.faq-item summary {
+  position: relative;
+  cursor: pointer;
+  list-style: none;
+  padding: 22px 44px 22px 0;
+  font-family: var(--serif);
+  font-size: 19px;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-item summary::after {
+  content: '+';
+  position: absolute;
+  right: 6px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-family: var(--sans);
+  font-size: 22px;
+  font-weight: 400;
+  color: var(--gold);
+}
+
+.faq-item[open] summary::after {
+  content: '–';
+}
+
+.faq-item p {
+  margin: 0 0 24px;
+  max-width: 78ch;
+  font-size: 15px;
+  line-height: 1.8;
+  color: #5f574f;
+}
+
+.faq-note {
+  max-width: 900px;
+  margin: 32px auto 0;
+  text-align: center;
+  font-size: 14px;
+  line-height: 1.8;
+  color: #635b54;
+}
+
+.faq-note .text-link {
+  font-size: 14px;
+}
+
 /* Contact Section */
 .contact {
   background: var(--maroon);
@@ -1451,6 +1597,31 @@ textarea {
   font-weight: 600;
 }
 
+.footer-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 28px;
+  padding: 22px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.footer-nav a {
+  color: #c7b8aa;
+  transition: color 0.2s;
+}
+
+.footer-nav a:hover {
+  color: var(--gold-light);
+}
+
+.footer-bottom {
+  flex-wrap: wrap;
+}
+
 /* Modern WhatsApp Floating Button (Circular Icon) */
 .floating-wa {
   position: fixed;
@@ -1613,6 +1784,26 @@ textarea {
   }
   .package-grid {
     grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Tablet header: tighten spacing before the logo and nav collide */
+@media (min-width: 769px) and (max-width: 940px) {
+  .header {
+    padding: 0 24px;
+  }
+  .brand-logo {
+    height: 44px;
+  }
+  .nav {
+    gap: 18px;
+  }
+  .nav > a:not(.nav-cta) {
+    font-size: 12.5px;
+  }
+  .nav-cta {
+    font-size: 12px;
+    padding: 8px 14px;
   }
 }
 
@@ -1799,6 +1990,37 @@ textarea {
   }
   .testimonial-bubble {
     padding: 26px 20px;
+  }
+
+  .area-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+  .area-card {
+    padding: 26px 20px;
+  }
+  .area-card h3 {
+    font-size: 21px;
+  }
+  .areas-note {
+    margin-top: 24px;
+  }
+
+  .faq-item summary {
+    font-size: 16.5px;
+    padding: 18px 34px 18px 0;
+  }
+  .faq-item p {
+    font-size: 14.5px;
+    margin-bottom: 20px;
+  }
+  .faq-note {
+    margin-top: 24px;
+  }
+
+  .footer-nav {
+    gap: 10px 18px;
+    font-size: 10.5px;
   }
 
   .contact {
