@@ -6,6 +6,8 @@ import haldiImg from './assets/images/haldi.jpg';
 import mandapImg from './assets/images/mandap.jpg';
 import receptionImg from './assets/images/reception.jpg';
 import stageImg from './assets/images/stage.jpg';
+import logoFull from './assets/logo-full.png';
+import logoIcon from './assets/logo-icon.png';
 
 const WA = 'https://wa.me/918423848321';
 
@@ -177,11 +179,7 @@ export default function App() {
 
       <header className={`header ${scrolled ? 'scrolled' : ''}`}>
         <a href="#home" className="brand" aria-label="Piyush Event and Decoration home">
-          <span className="brand-mark">P<span>✧</span></span>
-          <span className="brand-name">
-            PIYUSH
-            <small>EVENT & DECORATION</small>
-          </span>
+          <img src={logoFull} alt="Piyush Event & Decoration" className="brand-logo" />
         </a>
         <button
           className="menu-toggle"
@@ -209,12 +207,12 @@ export default function App() {
           className="hero"
           id="home"
           style={{
-            backgroundImage: `linear-gradient(90deg, rgba(22,13,15,.88) 0%, rgba(22,13,15,.65) 50%, rgba(22,13,15,.22) 100%), url(${photos.hero})`
+            backgroundImage: `linear-gradient(90deg, rgba(26,26,26,.88) 0%, rgba(26,26,26,.65) 50%, rgba(26,26,26,.22) 100%), url(${photos.hero})`
           }}
         >
           <div className="hero-content hero-entrance">
             <div className="eyebrow light">
-              <span /> THE ART OF CELEBRATION <span />
+              <span /> CREATING BEAUTIFUL MOMENTS <span />
             </div>
             <h1>
               Creating magical<br />
@@ -271,7 +269,7 @@ export default function App() {
             </a>
             <div className="intro-sign">
               <span>PIYUSH EVENT & DECORATION</span>
-              <b>Celebrations, beautifully designed.</b>
+              <b>Creating beautiful moments.</b>
             </div>
           </div>
         </section>
@@ -637,16 +635,16 @@ export default function App() {
 
       <footer className="footer">
         <div className="footer-top">
-          <a href="#home" className="brand footer-brand">
-            <span className="brand-mark">P<span>✧</span></span>
+          <a href="#home" className="brand footer-brand" aria-label="Piyush Event and Decoration home">
+            <img src={logoIcon} alt="" aria-hidden="true" className="brand-icon" />
             <span className="brand-name">
               PIYUSH
-              <small>EVENT & DECORATION</small>
+              <small>EVENT &amp; DECORATION</small>
             </span>
           </a>
           <p>
-            Making your most meaningful moments<br />
-            feel even more beautiful.
+            Creating beautiful moments<br />
+            for your most meaningful celebrations.
           </p>
           <a href="#home" className="back-top">
             BACK TO TOP ↑
